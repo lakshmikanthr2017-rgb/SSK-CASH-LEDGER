@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f4;color:#111;font-family:Arial,"Noto Sans Kannada",sans-serif}
+.app{max-width:1800px;margin:auto;padding:14px}
+.topbar{background:#17365d;color:#fff;padding:15px 18px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.topbar h1{font-size:22px;margin:0}.subtitle{font-size:14px;margin-top:4px}
+button{border:0;border-radius:5px;padding:9px 14px;cursor:pointer;background:#e7edf5}
+button.primary{background:#1769aa;color:#fff;font-weight:700;margin-top:14px}
+button.danger{background:#b3261e;color:#fff}.actions{display:flex;gap:8px}
+.settings,.entry-card{background:#fff;margin-top:12px;padding:14px;border-radius:8px;box-shadow:0 1px 4px #0002}
+.settings{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+label{font-size:13px;font-weight:700;display:flex;flex-direction:column;gap:5px}
+input{padding:8px;border:1px solid #aaa;border-radius:4px;min-width:170px}
+.form-grid{display:flex;gap:15px;flex-wrap:wrap}
+.two-panels{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:10px}
+.two-panels>div{border:1px solid #bbb;padding:10px;border-radius:6px}
+h2,h3{margin:5px 0 10px}.grant-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.ledger-wrap{background:#fff;margin-top:14px;padding:10px;overflow:auto;border-radius:8px}
+.print-head{text-align:center}
+#ledger{border-collapse:collapse;width:100%;min-width:1650px;table-layout:fixed}
+#ledger th,#ledger td{border:1px solid #333;padding:5px 4px;text-align:center;font-size:11px}
+#ledger th{background:#d9e2f3;font-weight:700}
+#ledger td:nth-child(2),#ledger td:nth-child(15){text-align:left}
+#ledger .spacer{background:#fff;border-top:0;border-bottom:0;width:8px;padding:0}
+.opening{background:#fff2cc;font-weight:700}.receipt{background:#e2f0d9}.totalrow{background:#d9e2f3;font-weight:700}
+.action-cell button{padding:4px 7px;font-size:11px}
+@media(max-width:900px){.two-panels{grid-template-columns:1fr}.grant-grid{grid-template-columns:repeat(2,1fr)}.topbar{align-items:flex-start;flex-direction:column}}
+@media print{
+@page{size:A4 landscape;margin:6mm}
+body{background:#fff}.app{padding:0;max-width:none}
+.no-print{display:none!important}.topbar{background:#fff;color:#000;border:0;padding:0}
+.topbar h1{font-size:16px}.subtitle{display:none}
+.settings,.entry-card{display:none}.ledger-wrap{padding:0;margin:0;overflow:visible}
+.print-head h2{font-size:14px;margin:2px}.print-head h3{font-size:12px;margin:2px}
+#ledger{min-width:0;width:100%}
+#ledger th,#ledger td{font-size:7px;padding:2px}
+#ledger th{height:28px}
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>PFMS CASH LEDGER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div>
+      <h1>CANARA BANK PFMS CASH LEDGER</h1>
+      <div class="subtitle">PFMS CASH LEDGER</div>
+    </div>
+    <div class="actions no-print">
+      <button id="printBtn">🖨 Print</button>
+      <button id="clearBtn" class="danger">Clear Data</button>
+    </div>
+  </header>
+
+  <section class="settings no-print">
+    <label>School Name
+      <input id="schoolName" value="GLPS BANDREHALLI THANDYA">
+    </label>
+    <label>Financial Year
+      <input id="financialYear" value="2025-26">
+    </label>
+    <label>Opening Date
+      <input id="openingDate" type="date">
+    </label>
+    <button id="saveSettings">Save School Details</button>
+  </section>
+
+  <section class="entry-card no-print">
+    <h2>Add Ledger Period</h2>
+    <div class="form-grid">
+      <label>Date <input id="entryDate" type="date"></label>
+      <label>Particulars <input id="entryParticulars" value="ಜಮಾ / ಖರ್ಚು"></label>
+    </div>
+
+    <div class="two-panels">
+      <div>
+        <h3>Receipt / ಜಮಾ</h3>
+        <div id="receiptInputs" class="grant-grid"></div>
+      </div>
+      <div>
+        <h3>Payment / ಖರ್ಚು</h3>
+        <div id="paymentInputs" class="grant-grid"></div>
+      </div>
+    </div>
+    <button id="addBtn" class="primary">＋ Add to Ledger</button>
+  </section>
+
+  <section class="ledger-wrap">
+    <div class="print-head">
+      <h2 id="printTitle">CANARA BANK PFMS CASH LEDGER 2025-26</h2>
+      <h3 id="printSchool">SCHOOL NAME : GLPS BANDREHALLI THANDYA</h3>
+    </div>
+
+    <table id="ledger">
+      <thead>
+        <tr>
+          <th colspan="12">RECEIPT / ಜಮಾ</th>
+          <th class="spacer"></th>
+          <th colspan="12">PAYMENT / ಖರ್ಚು</th>
+        </tr>
+        <tr>
+          <th>DATE</th><th>ವಿವರಗಳು</th>
+          <th>SCHOOL<br>GRANT</th><th>PTA<br>MEETING</th><th>ECO CLUB<br>GRANT</th>
+          <th>LBA<br>GRANT</th><th>UDISE+<br>GRANT</th><th>SDMC<br>TRAINING</th>
+          <th>LIBRARY<br>GRANT</th><th>TLM<br>GRANT</th><th>OTHER</th><th>TOTAL</th>
+          <th class="spacer"></th>
+          <th>DATE</th><th>ವಿವರಗಳು</th>
+          <th>SCHOOL<br>GRANT</th><th>PTA<br>MEETING</th><th>ECO CLUB<br>GRANT</th>
+          <th>LBA<br>GRANT</th><th>UDISE+<br>GRANT</th><th>SDMC<br>TRAINING</th>
+          <th>LIBRARY<br>GRANT</th><th>TLM<br>GRANT</th><th>OTHER</th><th>TOTAL</th>
+          <th class="no-print">ACTION</th>
+        </tr>
+      </thead>
+      <tbody id="ledgerBody"></tbody>
+      <tfoot id="ledgerFoot"></tfoot>
+    </table>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
